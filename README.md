@@ -57,10 +57,11 @@ This cross-compiler translates C code into ARM machine code, enabling developers
 
 ## How to Run
 
-### Clone Repo 
+### Clone Repo
+
 ```bash
-  git clone <https://github.com/Ayush-2404/C-to-Arm_Compiler.git>
-  cd project-root
+git clone https://github.com/chanda-dhami/C-to-Arm-Compiler.git
+cd C-to-Arm-Compiler
 ```
 
 ### Backend
